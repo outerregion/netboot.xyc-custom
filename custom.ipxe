@@ -1,0 +1,14 @@
+#!ipxe
+:win11-us
+kernel http://10.0.1.4:8280/ipxe/wimboot
+initrd http://10.0.1.4:8280/windows/win11-us/boot/bcd        BCD
+initrd http://10.0.1.4:8280/windows/win11-us/boot/boot.sdi  boot.sdi
+initrd http://10.0.1.4:8280/windows/win11-us/sources/boot.wim boot.wim
+boot
+
+:win11-intl
+kernel http://10.0.1.4:8280/ipxe/wimboot
+initrd http://10.0.1.4:8280/windows/win11-intl/boot/bcd        BCD
+initrd http://10.0.1.4:8280/windows/win11-intl/boot/boot.sdi  boot.sdi
+initrd http://10.0.1.4:8280/windows/win11-intl/sources/boot.wim boot.wim
+boot
